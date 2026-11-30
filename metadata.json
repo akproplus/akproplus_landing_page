@@ -1,0 +1,8 @@
+{
+  "name": "AKPRO+ - Landing Page",
+  "description": "Platform pengelolaan operasional dan akuntansi terpadu untuk koperasi Indonesia: akuntansi, kas & bank, kasir, persediaan, aset tetap, SDM, pajak, manufaktur, hingga audit trail.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
